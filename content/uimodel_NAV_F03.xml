@@ -1,0 +1,877 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<WebUIModel csempeMod="MENU" id="NAV_F03" info="Fémkereskedelmi/ koncesszori fémkereskedelmi készletnyilvántartás havi zárás" mainDocumentId="NAV_F03" major="1" minor="13" mukodesiMod="NORMAL" name="NAV_F03" templateType="single" tipus="ADATSZOLGALTATAS" webDefaultLength="4" webInfo="Fémkereskedelmi / koncesszori fémkereskedelmi készletnyilvántartás havi zárás" webName="NAV_F03" webOnell="false">
+    <Form id="NAV_F03" name="NAV_F03" webDefaultLength="4" webInfo="Fémkereskedelmi / koncesszori fémkereskedelmi készletnyilvántartás havi zárás" webName="NAV_F03">
+        <Assistants>
+            <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
+            <TileAssistants/>
+        </Assistants>
+        <Attachements>
+            <ATCSIZES size="0MB" sum_size="0MB" rsize="2147483647" rsum_size="2147483647"/>
+        </Attachements>
+        <DynamicStructure id="120019" maxCount="99">
+            <PartIndex fgId="120019" index="0"/>
+        </DynamicStructure>
+        <FieldGroup defaultGroup="false" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120004" name="Bejelentés azonosítására vonatkozó adatok" wId="FG1">
+            <Fid>0A0001F0112ZA</Fid>
+            <Fid>0A0001F0114ZA</Fid>
+            <Fid>0A0001E0113ZA</Fid>
+            <Layout type="GROUP" wId="FG1_G1">
+                <Layout type="INLINE" wId="FG1_G1_I1">
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG1_G1_I1_IG1">
+                        <Field id="0A0001F0112ZA" label="Hiánypótlás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="HIANYPOTLAS" webLength="4" wId="FG1_G1_I1_IG1_F1" calculated="false" default="false" help="D_4139.html" irids="9" metaType="4"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG1_G1_I1_IG2">
+                        <Field id="0A0001F0114ZA" label="Javítás" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="HELYESB" webLength="4" wId="FG1_G1_I1_IG2_F1" calculated="false" default="false" help="D_4232.html" irids="9" metaType="4"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG1_G1_I1_IG3">
+                        <Field id="0A0001E0113ZA" label="Hivatkozott beküldési azonosító" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="IKTATO.KAPCS_XML_ID" webLength="4" wId="FG1_G1_I1_IG3_F1" calculated="false" default="false" help="D_4141.html" irids="8" mask="###########################" maxLength="27" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="1" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" fgroupType="NORMAL" id="120002" name="Azonosító adatok" wId="FG2">
+            <Fid>0A0001E0117ZA</Fid>
+            <Fid>0A0001E0118ZA</Fid>
+            <Fid>0A0001E0115ZA</Fid>
+            <Fid>0A0001E0119ZA</Fid>
+            <Fid>0A0001E0120ZA</Fid>
+            <Fid>0A0001E0121ZA</Fid>
+            <Fid>0A0001E0122ZA</Fid>
+            <Layout type="GROUP" wId="FG2_G1">
+                <Layout type="INLINE" wId="FG2_G1_I1">
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG2_G1_I1_IG1">
+                        <Field id="0A0001E0117ZA" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="IKTATO.ADOIG" webLength="3" wId="FG2_G1_I1_IG1_F1" calculated="false" default="false" help="D_344.html" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG2_G1_I1_IG2">
+                        <Field id="0A0001E0118ZA" label="Telephely engedélyszám:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="IKTATO.ENGSZ" webLength="3" wId="FG2_G1_I1_IG2_F1" calculated="false" default="false" help="D_332.html" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG2_G1_I1_IG3">
+                        <Field id="0A0001E0115ZA" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="IKTATO.NEV" webLength="6" wId="FG2_G1_I1_IG3_F1" calculated="false" default="false" help="D_335.html" irids="8" maxLength="70" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG2_G1_I1_IG4">
+                        <Field id="0A0001E0119ZA" label="Telephely cím: Irsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="IKTATO.CIM_1" webLength="2" wId="FG2_G1_I1_IG4_F1" calculated="false" default="false" help="D_2010.html" irids="8" mask="####" maxLength="4" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG2_G1_I1_IG5">
+                        <Field id="0A0001E0120ZA" label="Város község" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="IKTATO.CIM_2" webLength="6" wId="FG2_G1_I1_IG5_F1" calculated="false" default="false" irids="8" maxLength="30" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG2_G1_I1_IG6">
+                        <Field id="0A0001E0121ZA" label="utca út" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="IKTATO.CIM_3" webLength="6" wId="FG2_G1_I1_IG6_F1" calculated="false" default="false" irids="8" maxLength="41" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG2_G1_I1_IG7">
+                        <Field id="0A0001E0122ZA" label="Hsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="IKTATO.CIM_4" webLength="3" wId="FG2_G1_I1_IG7_F1" calculated="false" default="false" irids="8" maxLength="10" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="2" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" fgroupType="NORMAL" id="120006" name="Időszak" wId="FG3">
+            <Fid>0A0001G0123ZA</Fid>
+            <Fid>0A0001G0124ZA</Fid>
+            <Layout type="GROUP" wId="FG3_G1">
+                <Layout type="INLINE" wId="FG3_G1_I1">
+                    <Layout fixGrid="false" type="INLINE_GROUP_HORIZONTAL" wId="FG3_G1_I1_IGH1">
+                        <Field id="0A0001G0123ZA" label="Időszak: " labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="DATE" vid="IKTATO.BTOL" webLength="2" wId="FG3_G1_I1_IGH1_F1" calculated="false" default="false" help="D_334.html" irids="3" mask="20##.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_G1_I1_IG2">
+                        <Field id="0A0001G0124ZA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="IKTATO.BIG" webLength="2" wId="FG3_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="20##.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="3" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" fgroupType="NORMAL" id="120009" name="Hitelesítésre vonatkozó adatok" wId="FG4">
+            <Fid>120054</Fid>
+            <Fid>0A0001H0126ZA</Fid>
+            <Fid>0A0001H0125ZA</Fid>
+            <Fid>0A0001H0127ZA</Fid>
+            <Layout type="GROUP" wId="FG4_G1">
+                <Layout type="INLINE" wId="FG4_G1_I1">
+                    <Layout fixGrid="false" grid="12" type="INLINE_GROUP" wId="FG4_G1_I1_IG1">
+                        <Field id="120054" label="Felelősségem tudatában kijelentem, hogy a közölt adatok a valóságnak megfelelnek." mandatory="false" readonly="false" searcher="false" style="text--align-left" type="LABEL" webLength="12" wId="FG4_G1_I1_IG1_F1" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_G1_I1_IG2">
+                        <Field id="0A0001H0126ZA" label="Kelt" labelGrid="4" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="IKTATO.BKELT" webLength="4" wId="FG4_G1_I1_IG2_F1" calculated="true" default="false" help="D_357.html" irids="3" mask="20##.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_G1_I1_IG3">
+                        <Field id="0A0001H0125ZA" label="Aláírás helysége" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="KELTHELY" webLength="4" wId="FG4_G1_I1_IG3_F1" calculated="false" default="false" help="D_356.html" irids="8" maxLength="30" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG4_G1_I1_IG4">
+                        <Field id="0A0001H0127ZA" label="Bejelentő azonosító" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="BEJAZON" webLength="4" wId="FG4_G1_I1_IG4_F1" calculated="false" default="false" help="D_4891.html" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120015" chainView="VERTICAL" defaultGroup="false" index="4" maxCount="99" nextId="120019" toggleSwitch="false" type="DYNAMIC" webHelp="G_120019.html" fgroupType="NORMAL" id="120019" name="Növekedés / Csökkenés" wId="FG5">
+            <Fid>0BXXXXB0105ZA</Fid>
+            <Fid>0BXXXXC0106ZA</Fid>
+            <Fid>0BXXXXC0107ZA</Fid>
+            <Fid>120037</Fid>
+            <Fid>0BXXXXC0001AA</Fid>
+            <Fid>0BXXXXC0001BA</Fid>
+            <Fid>0BXXXXC0001CA</Fid>
+            <Fid>0BXXXXC0002AA</Fid>
+            <Fid>0BXXXXC0002BA</Fid>
+            <Fid>0BXXXXC0002CA</Fid>
+            <Fid>0BXXXXC0003AA</Fid>
+            <Fid>0BXXXXC0003BA</Fid>
+            <Fid>0BXXXXC0003CA</Fid>
+            <Fid>0BXXXXC0004AA</Fid>
+            <Fid>0BXXXXC0004BA</Fid>
+            <Fid>0BXXXXC0004CA</Fid>
+            <Fid>0BXXXXC0005AA</Fid>
+            <Fid>0BXXXXC0005BA</Fid>
+            <Fid>0BXXXXC0005CA</Fid>
+            <Fid>0BXXXXC0006AA</Fid>
+            <Fid>0BXXXXC0006BA</Fid>
+            <Fid>0BXXXXC0006CA</Fid>
+            <Fid>0BXXXXC0007AA</Fid>
+            <Fid>0BXXXXC0007BA</Fid>
+            <Fid>0BXXXXC0007CA</Fid>
+            <Fid>0BXXXXC0008AA</Fid>
+            <Fid>0BXXXXC0008BA</Fid>
+            <Fid>0BXXXXC0008CA</Fid>
+            <Fid>0BXXXXC0009AA</Fid>
+            <Fid>0BXXXXC0009BA</Fid>
+            <Fid>0BXXXXC0009CA</Fid>
+            <Fid>0BXXXXC0010AA</Fid>
+            <Fid>0BXXXXC0010BA</Fid>
+            <Fid>0BXXXXC0010CA</Fid>
+            <Fid>0BXXXXC0011AA</Fid>
+            <Fid>0BXXXXC0011BA</Fid>
+            <Fid>0BXXXXC0011CA</Fid>
+            <Fid>0BXXXXC0012AA</Fid>
+            <Fid>0BXXXXC0012BA</Fid>
+            <Fid>0BXXXXC0012CA</Fid>
+            <Fid>0BXXXXC0013AA</Fid>
+            <Fid>0BXXXXC0013BA</Fid>
+            <Fid>0BXXXXC0013CA</Fid>
+            <Fid>0BXXXXC0014AA</Fid>
+            <Fid>0BXXXXC0014BA</Fid>
+            <Fid>0BXXXXC0014CA</Fid>
+            <Fid>0BXXXXC0108ZA</Fid>
+            <Fid>120040</Fid>
+            <Fid>0BXXXXC0015DA</Fid>
+            <Fid>0BXXXXC0015EA</Fid>
+            <Fid>0BXXXXC0015FA</Fid>
+            <Fid>0BXXXXC0016DA</Fid>
+            <Fid>0BXXXXC0016EA</Fid>
+            <Fid>0BXXXXC0016FA</Fid>
+            <Fid>0BXXXXC0017DA</Fid>
+            <Fid>0BXXXXC0017EA</Fid>
+            <Fid>0BXXXXC0017FA</Fid>
+            <Fid>0BXXXXC0018DA</Fid>
+            <Fid>0BXXXXC0018EA</Fid>
+            <Fid>0BXXXXC0018FA</Fid>
+            <Fid>0BXXXXC0019DA</Fid>
+            <Fid>0BXXXXC0019EA</Fid>
+            <Fid>0BXXXXC0019FA</Fid>
+            <Fid>0BXXXXC0020DA</Fid>
+            <Fid>0BXXXXC0020EA</Fid>
+            <Fid>0BXXXXC0020FA</Fid>
+            <Fid>0BXXXXC0021DA</Fid>
+            <Fid>0BXXXXC0021EA</Fid>
+            <Fid>0BXXXXC0021FA</Fid>
+            <Fid>0BXXXXC0022DA</Fid>
+            <Fid>0BXXXXC0022EA</Fid>
+            <Fid>0BXXXXC0022FA</Fid>
+            <Fid>0BXXXXC0023DA</Fid>
+            <Fid>0BXXXXC0023EA</Fid>
+            <Fid>0BXXXXC0023FA</Fid>
+            <Fid>0BXXXXC0024DA</Fid>
+            <Fid>0BXXXXC0024EA</Fid>
+            <Fid>0BXXXXC0024FA</Fid>
+            <Fid>0BXXXXC0025DA</Fid>
+            <Fid>0BXXXXC0025EA</Fid>
+            <Fid>0BXXXXC0025FA</Fid>
+            <Fid>0BXXXXC0026DA</Fid>
+            <Fid>0BXXXXC0026EA</Fid>
+            <Fid>0BXXXXC0026FA</Fid>
+            <Fid>0BXXXXC0027DA</Fid>
+            <Fid>0BXXXXC0027EA</Fid>
+            <Fid>0BXXXXC0027FA</Fid>
+            <Fid>0BXXXXC0028DA</Fid>
+            <Fid>0BXXXXC0028EA</Fid>
+            <Fid>0BXXXXC0028FA</Fid>
+            <Fid>0BXXXXC0109ZA</Fid>
+            <Fid>0BXXXXC0029GA</Fid>
+            <Fid>0BXXXXC0029IA</Fid>
+            <Fid>0BXXXXC0030GA</Fid>
+            <Fid>0BXXXXC0030IA</Fid>
+            <Fid>0BXXXXC0031GA</Fid>
+            <Fid>0BXXXXC0031IA</Fid>
+            <Fid>0BXXXXC0032GA</Fid>
+            <Fid>0BXXXXC0032IA</Fid>
+            <InputKeyword>Növekedés összesen:</InputKeyword>
+            <EnabledView>VERTICAL</EnabledView>
+            <Layout type="GROUP" wId="FG5_G1">
+                <Layout type="INLINE" wId="FG5_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G1_I1_IG1">
+                        <Field id="0BXXXXB0105ZA" label="Lapszám:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="LAPSZAM" webLength="1" wId="FG5_G1_I1_IG1_F1" calculated="true" default="false" irids="3" mask="##" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G1_I1_IG2">
+                        <Field id="0BXXXXC0106ZA" label="Vámtarifaszám:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="HS" webLength="2" wId="FG5_G1_I1_IG2_F1" calculated="false" default="false" dynList="false" help="D_9781.html" irids="8" maxLength="4" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G1_I1_IG3">
+                        <Field id="0BXXXXC0107ZA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="HSMEGN" webLength="3" wId="FG5_G1_I1_IG3_F1" calculated="true" default="false" help="D_9780.html" irids="8" maxLength="100" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP">
+                        <Field id="120029" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="6" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G1_I1_IG5">
+                        <Field id="120037" label="Növekedés:" mandatory="false" readonly="false" searcher="false" type="LABEL" webLength="2" wId="FG5_G1_I1_IG5_F1" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="10" type="INLINE_GROUP">
+                        <Field id="120038" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="10" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G1_I1_IG7">
+                        <Field id="0BXXXXC0001AA" label="Sorsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ01" webLength="1" wId="FG5_G1_I1_IG7_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G1_I1_IG8">
+                        <Field id="0BXXXXC0001BA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="JOGCIM01" webLength="2" wId="FG5_G1_I1_IG8_F1" calculated="false" default="false" dynList="false" help="D_9783.html" irids="3" maxLength="3" metaType="2" validation="true" valuesListIndex="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G1_I1_IG9">
+                        <Field id="0BXXXXC0001CA" label="Mennyiség (kg)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY01" webLength="3" wId="FG5_G1_I1_IG9_F1" calculated="false" default="false" help="D_9784.html" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G1_I1_IG10">
+                        <Field id="0BXXXXC0002AA" label="Sorsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ02" webLength="1" wId="FG5_G1_I1_IG10_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G1_I1_IG11">
+                        <Field id="0BXXXXC0002BA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="JOGCIM02" webLength="2" wId="FG5_G1_I1_IG11_F1" calculated="false" default="false" dynList="false" irids="3" maxLength="3" metaType="2" validation="true" valuesListIndex="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G1_I1_IG12">
+                        <Field id="0BXXXXC0002CA" label="Mennyiség (kg)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY02" webLength="3" wId="FG5_G1_I1_IG12_F1" calculated="false" default="false" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G1_I1_IG13">
+                        <Field id="0BXXXXC0003AA" label="Sorsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ03" webLength="1" wId="FG5_G1_I1_IG13_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G1_I1_IG14">
+                        <Field id="0BXXXXC0003BA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="JOGCIM03" webLength="2" wId="FG5_G1_I1_IG14_F1" calculated="false" default="false" dynList="false" irids="3" maxLength="3" metaType="2" validation="true" valuesListIndex="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G1_I1_IG15">
+                        <Field id="0BXXXXC0003CA" label="Mennyiség (kg)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY03" webLength="3" wId="FG5_G1_I1_IG15_F1" calculated="false" default="false" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G1_I1_IG16">
+                        <Field id="0BXXXXC0004AA" label="Sorsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ04" webLength="1" wId="FG5_G1_I1_IG16_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G1_I1_IG17">
+                        <Field id="0BXXXXC0004BA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="JOGCIM04" webLength="2" wId="FG5_G1_I1_IG17_F1" calculated="false" default="false" dynList="false" irids="3" maxLength="3" metaType="2" validation="true" valuesListIndex="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G1_I1_IG18">
+                        <Field id="0BXXXXC0004CA" label="Mennyiség (kg)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY04" webLength="3" wId="FG5_G1_I1_IG18_F1" calculated="false" default="false" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G1_I1_IG19">
+                        <Field id="0BXXXXC0005AA" label="Sorsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ05" webLength="1" wId="FG5_G1_I1_IG19_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G1_I1_IG20">
+                        <Field id="0BXXXXC0005BA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="JOGCIM05" webLength="2" wId="FG5_G1_I1_IG20_F1" calculated="false" default="false" dynList="false" irids="3" maxLength="3" metaType="2" validation="true" valuesListIndex="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G1_I1_IG21">
+                        <Field id="0BXXXXC0005CA" label="Mennyiség (kg)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY05" webLength="3" wId="FG5_G1_I1_IG21_F1" calculated="false" default="false" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G1_I1_IG22">
+                        <Field id="0BXXXXC0006AA" label="Sorsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ06" webLength="1" wId="FG5_G1_I1_IG22_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G1_I1_IG23">
+                        <Field id="0BXXXXC0006BA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="JOGCIM06" webLength="2" wId="FG5_G1_I1_IG23_F1" calculated="false" default="false" dynList="false" irids="3" maxLength="3" metaType="2" validation="true" valuesListIndex="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G1_I1_IG24">
+                        <Field id="0BXXXXC0006CA" label="Mennyiség (kg)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY06" webLength="3" wId="FG5_G1_I1_IG24_F1" calculated="false" default="false" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G1_I1_IG25">
+                        <Field id="0BXXXXC0007AA" label="Sorsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ07" webLength="1" wId="FG5_G1_I1_IG25_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G1_I1_IG26">
+                        <Field id="0BXXXXC0007BA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="JOGCIM07" webLength="2" wId="FG5_G1_I1_IG26_F1" calculated="false" default="false" dynList="false" irids="3" maxLength="3" metaType="2" validation="true" valuesListIndex="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G1_I1_IG27">
+                        <Field id="0BXXXXC0007CA" label="Mennyiség (kg)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY07" webLength="3" wId="FG5_G1_I1_IG27_F1" calculated="false" default="false" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G1_I1_IG28">
+                        <Field id="0BXXXXC0008AA" label="Sorsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ08" webLength="1" wId="FG5_G1_I1_IG28_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G1_I1_IG29">
+                        <Field id="0BXXXXC0008BA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="JOGCIM08" webLength="2" wId="FG5_G1_I1_IG29_F1" calculated="false" default="false" dynList="false" irids="3" maxLength="3" metaType="2" validation="true" valuesListIndex="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G1_I1_IG30">
+                        <Field id="0BXXXXC0008CA" label="Mennyiség (kg)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY08" webLength="3" wId="FG5_G1_I1_IG30_F1" calculated="false" default="false" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G1_I1_IG31">
+                        <Field id="0BXXXXC0009AA" label="Sorsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ09" webLength="1" wId="FG5_G1_I1_IG31_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G1_I1_IG32">
+                        <Field id="0BXXXXC0009BA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="JOGCIM09" webLength="2" wId="FG5_G1_I1_IG32_F1" calculated="false" default="false" dynList="false" irids="3" maxLength="3" metaType="2" validation="true" valuesListIndex="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G1_I1_IG33">
+                        <Field id="0BXXXXC0009CA" label="Mennyiség (kg)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY09" webLength="3" wId="FG5_G1_I1_IG33_F1" calculated="false" default="false" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G1_I1_IG34">
+                        <Field id="0BXXXXC0010AA" label="Sorsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ10" webLength="1" wId="FG5_G1_I1_IG34_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G1_I1_IG35">
+                        <Field id="0BXXXXC0010BA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="JOGCIM10" webLength="2" wId="FG5_G1_I1_IG35_F1" calculated="false" default="false" dynList="false" irids="3" maxLength="3" metaType="2" validation="true" valuesListIndex="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G1_I1_IG36">
+                        <Field id="0BXXXXC0010CA" label="Mennyiség (kg)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY10" webLength="3" wId="FG5_G1_I1_IG36_F1" calculated="false" default="false" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G1_I1_IG37">
+                        <Field id="0BXXXXC0011AA" label="Sorsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ11" webLength="1" wId="FG5_G1_I1_IG37_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G1_I1_IG38">
+                        <Field id="0BXXXXC0011BA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="JOGCIM11" webLength="2" wId="FG5_G1_I1_IG38_F1" calculated="false" default="false" dynList="false" irids="3" maxLength="3" metaType="2" validation="true" valuesListIndex="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G1_I1_IG39">
+                        <Field id="0BXXXXC0011CA" label="Mennyiség (kg)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY11" webLength="3" wId="FG5_G1_I1_IG39_F1" calculated="false" default="false" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G1_I1_IG40">
+                        <Field id="0BXXXXC0012AA" label="Sorsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ12" webLength="1" wId="FG5_G1_I1_IG40_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G1_I1_IG41">
+                        <Field id="0BXXXXC0012BA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="JOGCIM12" webLength="2" wId="FG5_G1_I1_IG41_F1" calculated="false" default="false" dynList="false" irids="3" maxLength="3" metaType="2" validation="true" valuesListIndex="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G1_I1_IG42">
+                        <Field id="0BXXXXC0012CA" label="Mennyiség (kg)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY12" webLength="3" wId="FG5_G1_I1_IG42_F1" calculated="false" default="false" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G1_I1_IG43">
+                        <Field id="0BXXXXC0013AA" label="Sorsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ13" webLength="1" wId="FG5_G1_I1_IG43_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G1_I1_IG44">
+                        <Field id="0BXXXXC0013BA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="JOGCIM13" webLength="2" wId="FG5_G1_I1_IG44_F1" calculated="false" default="false" dynList="false" irids="3" maxLength="3" metaType="2" validation="true" valuesListIndex="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G1_I1_IG45">
+                        <Field id="0BXXXXC0013CA" label="Mennyiség (kg)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY13" webLength="3" wId="FG5_G1_I1_IG45_F1" calculated="false" default="false" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G1_I1_IG46">
+                        <Field id="0BXXXXC0014AA" label="Sorsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ14" webLength="1" wId="FG5_G1_I1_IG46_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G1_I1_IG47">
+                        <Field id="0BXXXXC0014BA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="JOGCIM14" webLength="2" wId="FG5_G1_I1_IG47_F1" calculated="false" default="false" dynList="false" irids="3" maxLength="3" metaType="2" validation="true" valuesListIndex="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G1_I1_IG48">
+                        <Field id="0BXXXXC0014CA" label="Mennyiség (kg)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY14" webLength="3" wId="FG5_G1_I1_IG48_F1" calculated="false" default="false" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_G1_I1_IG49">
+                        <Field id="0BXXXXC0108ZA" label="Növekedés összesen:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="NOVOSSZ2" webLength="4" wId="FG5_G1_I1_IG49_F1" calculated="true" default="false" help="D_9878.html" irids="4" mask="#############" maxLength="13" metaType="2" round="2">
+                            <Keyword>Növekedés összesen:</Keyword>
+                        </Field>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG5_G2">
+                <Layout type="INLINE" wId="FG5_G2_I1">
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G2_I1_IG1">
+                        <Field id="120040" label="Csökkenés" mandatory="false" readonly="false" searcher="false" type="LABEL" webLength="3" wId="FG5_G2_I1_IG1_F1" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="9" type="INLINE_GROUP">
+                        <Field id="120041" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="9" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G2_I1_IG3">
+                        <Field id="0BXXXXC0015DA" label="Sorsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ15" webLength="1" wId="FG5_G2_I1_IG3_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G2_I1_IG4">
+                        <Field id="0BXXXXC0015EA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="JOGCIM15" webLength="2" wId="FG5_G2_I1_IG4_F1" calculated="false" default="false" dynList="false" help="D_9879.html" irids="3" maxLength="3" metaType="2" validation="true" valuesListIndex="3"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G2_I1_IG5">
+                        <Field id="0BXXXXC0015FA" label="Mennyiség (kg)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY15" webLength="3" wId="FG5_G2_I1_IG5_F1" calculated="false" default="false" help="D_9880.html" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G2_I1_IG6">
+                        <Field id="0BXXXXC0016DA" label="Sorsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ16" webLength="1" wId="FG5_G2_I1_IG6_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G2_I1_IG7">
+                        <Field id="0BXXXXC0016EA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="JOGCIM16" webLength="2" wId="FG5_G2_I1_IG7_F1" calculated="false" default="false" dynList="false" irids="3" maxLength="3" metaType="2" validation="true" valuesListIndex="3"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G2_I1_IG8">
+                        <Field id="0BXXXXC0016FA" label="Mennyiség (kg)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY16" webLength="3" wId="FG5_G2_I1_IG8_F1" calculated="false" default="false" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G2_I1_IG9">
+                        <Field id="0BXXXXC0017DA" label="Sorsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ17" webLength="1" wId="FG5_G2_I1_IG9_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G2_I1_IG10">
+                        <Field id="0BXXXXC0017EA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="JOGCIM17" webLength="2" wId="FG5_G2_I1_IG10_F1" calculated="false" default="false" dynList="false" irids="3" maxLength="3" metaType="2" validation="true" valuesListIndex="3"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G2_I1_IG11">
+                        <Field id="0BXXXXC0017FA" label="Mennyiség (kg)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY17" webLength="3" wId="FG5_G2_I1_IG11_F1" calculated="false" default="false" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G2_I1_IG12">
+                        <Field id="0BXXXXC0018DA" label="Sorsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ18" webLength="1" wId="FG5_G2_I1_IG12_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G2_I1_IG13">
+                        <Field id="0BXXXXC0018EA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="JOGCIM18" webLength="2" wId="FG5_G2_I1_IG13_F1" calculated="false" default="false" dynList="false" irids="3" maxLength="3" metaType="2" validation="true" valuesListIndex="3"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G2_I1_IG14">
+                        <Field id="0BXXXXC0018FA" label="Mennyiség (kg)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY18" webLength="3" wId="FG5_G2_I1_IG14_F1" calculated="false" default="false" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G2_I1_IG15">
+                        <Field id="0BXXXXC0019DA" label="Sorsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ19" webLength="1" wId="FG5_G2_I1_IG15_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G2_I1_IG16">
+                        <Field id="0BXXXXC0019EA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="JOGCIM19" webLength="2" wId="FG5_G2_I1_IG16_F1" calculated="false" default="false" dynList="false" irids="3" maxLength="3" metaType="2" validation="true" valuesListIndex="3"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G2_I1_IG17">
+                        <Field id="0BXXXXC0019FA" label="Mennyiség (kg)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY19" webLength="3" wId="FG5_G2_I1_IG17_F1" calculated="false" default="false" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G2_I1_IG18">
+                        <Field id="0BXXXXC0020DA" label="Sorsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ20" webLength="1" wId="FG5_G2_I1_IG18_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G2_I1_IG19">
+                        <Field id="0BXXXXC0020EA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="JOGCIM20" webLength="2" wId="FG5_G2_I1_IG19_F1" calculated="false" default="false" dynList="false" irids="3" maxLength="3" metaType="2" validation="true" valuesListIndex="3"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G2_I1_IG20">
+                        <Field id="0BXXXXC0020FA" label="Mennyiség (kg)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY20" webLength="3" wId="FG5_G2_I1_IG20_F1" calculated="false" default="false" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G2_I1_IG21">
+                        <Field id="0BXXXXC0021DA" label="Sorsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ21" webLength="1" wId="FG5_G2_I1_IG21_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G2_I1_IG22">
+                        <Field id="0BXXXXC0021EA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="JOGCIM21" webLength="2" wId="FG5_G2_I1_IG22_F1" calculated="false" default="false" dynList="false" irids="3" maxLength="3" metaType="2" validation="true" valuesListIndex="3"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G2_I1_IG23">
+                        <Field id="0BXXXXC0021FA" label="Mennyiség (kg)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY21" webLength="3" wId="FG5_G2_I1_IG23_F1" calculated="false" default="false" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G2_I1_IG24">
+                        <Field id="0BXXXXC0022DA" label="Sorsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ22" webLength="1" wId="FG5_G2_I1_IG24_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G2_I1_IG25">
+                        <Field id="0BXXXXC0022EA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="JOGCIM22" webLength="2" wId="FG5_G2_I1_IG25_F1" calculated="false" default="false" dynList="false" irids="3" maxLength="3" metaType="2" validation="true" valuesListIndex="3"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G2_I1_IG26">
+                        <Field id="0BXXXXC0022FA" label="Mennyiség (kg)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY22" webLength="3" wId="FG5_G2_I1_IG26_F1" calculated="false" default="false" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G2_I1_IG27">
+                        <Field id="0BXXXXC0023DA" label="Sorsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ23" webLength="1" wId="FG5_G2_I1_IG27_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G2_I1_IG28">
+                        <Field id="0BXXXXC0023EA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="JOGCIM23" webLength="2" wId="FG5_G2_I1_IG28_F1" calculated="false" default="false" dynList="false" irids="3" maxLength="3" metaType="2" validation="true" valuesListIndex="3"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G2_I1_IG29">
+                        <Field id="0BXXXXC0023FA" label="Mennyiség (kg)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY23" webLength="3" wId="FG5_G2_I1_IG29_F1" calculated="false" default="false" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G2_I1_IG30">
+                        <Field id="0BXXXXC0024DA" label="Sorsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ24" webLength="1" wId="FG5_G2_I1_IG30_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G2_I1_IG31">
+                        <Field id="0BXXXXC0024EA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="JOGCIM24" webLength="2" wId="FG5_G2_I1_IG31_F1" calculated="false" default="false" dynList="false" irids="3" maxLength="3" metaType="2" validation="true" valuesListIndex="3"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G2_I1_IG32">
+                        <Field id="0BXXXXC0024FA" label="Mennyiség (kg)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY24" webLength="3" wId="FG5_G2_I1_IG32_F1" calculated="false" default="false" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G2_I1_IG33">
+                        <Field id="0BXXXXC0025DA" label="Sorsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ25" webLength="1" wId="FG5_G2_I1_IG33_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G2_I1_IG34">
+                        <Field id="0BXXXXC0025EA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="JOGCIM25" webLength="2" wId="FG5_G2_I1_IG34_F1" calculated="false" default="false" dynList="false" irids="3" maxLength="3" metaType="2" validation="true" valuesListIndex="3"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G2_I1_IG35">
+                        <Field id="0BXXXXC0025FA" label="Mennyiség (kg)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY25" webLength="3" wId="FG5_G2_I1_IG35_F1" calculated="false" default="false" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G2_I1_IG36">
+                        <Field id="0BXXXXC0026DA" label="Sorsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ26" webLength="1" wId="FG5_G2_I1_IG36_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G2_I1_IG37">
+                        <Field id="0BXXXXC0026EA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="JOGCIM26" webLength="2" wId="FG5_G2_I1_IG37_F1" calculated="false" default="false" dynList="false" irids="3" maxLength="3" metaType="2" validation="true" valuesListIndex="3"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G2_I1_IG38">
+                        <Field id="0BXXXXC0026FA" label="Mennyiség (kg)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY26" webLength="3" wId="FG5_G2_I1_IG38_F1" calculated="false" default="false" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G2_I1_IG39">
+                        <Field id="0BXXXXC0027DA" label="Sorsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ27" webLength="1" wId="FG5_G2_I1_IG39_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G2_I1_IG40">
+                        <Field id="0BXXXXC0027EA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="JOGCIM27" webLength="2" wId="FG5_G2_I1_IG40_F1" calculated="false" default="false" dynList="false" irids="3" maxLength="3" metaType="2" validation="true" valuesListIndex="3"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G2_I1_IG41">
+                        <Field id="0BXXXXC0027FA" label="Mennyiség (kg)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY27" webLength="3" wId="FG5_G2_I1_IG41_F1" calculated="false" default="false" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G2_I1_IG42">
+                        <Field id="0BXXXXC0028DA" label="Sorsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ28" webLength="1" wId="FG5_G2_I1_IG42_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G2_I1_IG43">
+                        <Field id="0BXXXXC0028EA" label="Jogcím" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="JOGCIM28" webLength="2" wId="FG5_G2_I1_IG43_F1" calculated="false" default="false" dynList="false" irids="3" maxLength="3" metaType="2" validation="true" valuesListIndex="3"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G2_I1_IG44">
+                        <Field id="0BXXXXC0028FA" label="Mennyiség (kg)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY28" webLength="3" wId="FG5_G2_I1_IG44_F1" calculated="false" default="false" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_G2_I1_IG45">
+                        <Field id="0BXXXXC0109ZA" label="Csökkenés összesen:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="CSOKKOSSZ2" webLength="4" wId="FG5_G2_I1_IG45_F1" calculated="true" default="false" help="D_9907.html" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG5_G3">
+                <Layout type="INLINE" wId="FG5_G3_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G3_I1_IG1">
+                        <Field id="0BXXXXC0029GA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="NYITOSORSZ" webLength="1" wId="FG5_G3_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G3_I1_IG2">
+                        <Field id="0BXXXXC0029IA" label="Nyitó készlet:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="NYITOOSSZ" webLength="3" wId="FG5_G3_I1_IG2_F1" calculated="false" default="false" help="D_9908.html" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="8" type="INLINE_GROUP">
+                        <Field id="120050" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="8" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G3_I1_IG4">
+                        <Field id="0BXXXXC0030GA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="NOVSORSZ" webLength="1" wId="FG5_G3_I1_IG4_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G3_I1_IG5">
+                        <Field id="0BXXXXC0030IA" label="Növekedés:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="NOVOSSZ" webLength="3" wId="FG5_G3_I1_IG5_F1" calculated="true" default="false" help="D_9909.html" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="8" type="INLINE_GROUP">
+                        <Field id="120051" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="8" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G3_I1_IG7">
+                        <Field id="0BXXXXC0031GA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="CSOKKSORSZ" webLength="1" wId="FG5_G3_I1_IG7_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G3_I1_IG8">
+                        <Field id="0BXXXXC0031IA" label="Csökkenés:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="CSOKKOSSZ" webLength="3" wId="FG5_G3_I1_IG8_F1" calculated="true" default="false" help="D_9910.html" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="8" type="INLINE_GROUP">
+                        <Field id="120052" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="8" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G3_I1_IG10">
+                        <Field id="0BXXXXC0032GA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ZAROSORSZ" webLength="1" wId="FG5_G3_I1_IG10_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G3_I1_IG11">
+                        <Field id="0BXXXXC0032IA" label="Záró készlet:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ZAROOSSZ" webLength="3" wId="FG5_G3_I1_IG11_F1" calculated="true" default="false" help="D_9844.html" irids="4" mask="#############" maxLength="13" metaType="2" round="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="8" type="INLINE_GROUP">
+                        <Field id="120053" mandatory="false" readonly="false" searcher="false" separatorType="EMPTY" type="SEPARATOR" webLength="8" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <GuiLabel grid="2" id="120037" label="Növekedés:"/>
+        <GuiLabel grid="3" id="120040" label="Csökkenés"/>
+        <GuiLabel grid="12" id="120054" style="text--align-left" label="Felelősségem tudatában kijelentem, hogy a közölt adatok a valóságnak megfelelnek."/>
+        <InputRule irid="1" irule="[A-Z]"/>
+        <InputRule irid="2" irule="[0-9,.]"/>
+        <InputRule irid="3" irule="[0-9]"/>
+        <InputRule irid="4" irule="[0-9+\-,.]"/>
+        <InputRule irid="5" irule="[A-Z0-9]"/>
+        <InputRule irid="6" irule="[A-ZÁÉÍÓÖŐÚÜŰ]"/>
+        <InputRule irid="7" irule="[^0-9]"/>
+        <InputRule irid="8" irule="[\x20-\uFFFF]"/>
+        <InputRule irid="9" irule="[ X]"/>
+        <InputRule irid="10" irule="[0-9+-]"/>
+        <Menu>
+            <MenuItem id="ROOT_MENUITEM" leaf="false" name="Mezők hozzáadása" pos="0" wizard="false">
+                <MenuItem help="M_120003.html" id="120003" leaf="true" name="Bejelentés azonosítására vonatkozó adatok" parentId="ROOT_MENUITEM" pos="1" wizard="false">
+                    <FieldGroupId>120004</FieldGroupId>
+                </MenuItem>
+                <MenuItem help="M_120001.html" id="120001" leaf="true" name="Azonosító adatok" parentId="ROOT_MENUITEM" pos="2" wizard="false">
+                    <FieldGroupId>120002</FieldGroupId>
+                </MenuItem>
+                <MenuItem help="M_120005.html" id="120005" leaf="true" name="Időszak" parentId="ROOT_MENUITEM" pos="3" wizard="false">
+                    <FieldGroupId>120006</FieldGroupId>
+                </MenuItem>
+                <MenuItem help="M_120007.html" id="120007" leaf="true" name="Hitelesítésre vonatkozó adatok" parentId="ROOT_MENUITEM" pos="4" wizard="false">
+                    <FieldGroupId>120009</FieldGroupId>
+                </MenuItem>
+                <MenuItem help="M_120013.html" id="120013" leaf="true" name="Összesítő adatok" parentId="ROOT_MENUITEM" pos="5" wizard="false">
+                    <FieldGroupId>120019</FieldGroupId>
+                </MenuItem>
+            </MenuItem>
+            <TileMenus>
+                <TileMenuItem id="120003"/>
+                <TileMenuItem id="120001"/>
+                <TileMenuItem id="120005"/>
+                <TileMenuItem id="120007"/>
+                <TileMenuItem id="120013"/>
+            </TileMenus>
+        </Menu>
+        <Message id="1" msgLevel="fatalerror">
+            <CalcId>101000</CalcId>
+            <CalcId>101001</CalcId>
+            <CalcId>101002</CalcId>
+            <CalcId>101003</CalcId>
+            <CalcId>101004</CalcId>
+            <CalcId>101005</CalcId>
+            <CalcId>101006</CalcId>
+            <CalcId>101007</CalcId>
+            <CalcId>101008</CalcId>
+            <CalcId>101009</CalcId>
+            <CalcId>101010</CalcId>
+            <CalcId>101011</CalcId>
+            <CalcId>101012</CalcId>
+            <CalcId>101013</CalcId>
+            <Msg>A növekedés jogcím és a kapcsolódó mennyiség mezők kitöltése csak együttesen érvényes. Amennyiben az egyik mező kitöltésre került, a másik mező megadása is kötelező ugyanazon adatsoron belül.  (Hibakód=&lt;M052&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="fatalerror">
+            <CalcId>101014</CalcId>
+            <CalcId>101015</CalcId>
+            <CalcId>101016</CalcId>
+            <CalcId>101017</CalcId>
+            <CalcId>101018</CalcId>
+            <CalcId>101019</CalcId>
+            <CalcId>101020</CalcId>
+            <CalcId>101021</CalcId>
+            <CalcId>101022</CalcId>
+            <CalcId>101023</CalcId>
+            <CalcId>101024</CalcId>
+            <CalcId>101025</CalcId>
+            <CalcId>101026</CalcId>
+            <CalcId>101027</CalcId>
+            <Msg>A csőkkenési jogcím és a kapcsolódó mennyiség mezők kitöltése csak együttesen érvényes. Amennyiben az egyik mező kitöltésre került, a másik mező megadása is kötelező ugyanazon adatsoron belül.   (Hibakód=&lt;M055&gt;)</Msg>
+        </Message>
+        <Message id="3" msgLevel="fatalerror">
+            <CalcId>101028</CalcId>
+            <Msg>Hiánypótlás és Javítás egyszerre nem jelölhető!!  (Hibakód=&lt;M022&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="fatalerror">
+            <CalcId>101029</CalcId>
+            <Msg>Az Időszak kezdő és záró dátumának  ugyanabba a hónapba kell esnie!  (Hibakód=&lt;M033&gt;)</Msg>
+        </Message>
+        <Message id="5" msgLevel="fatalerror">
+            <CalcId>101030</CalcId>
+            <Msg>A  Dátum mezőben megadott dátum korábbi, mint az Időszak rovat záró dátuma!  (Hibakód=&lt;M044&gt;)</Msg>
+        </Message>
+        <Message id="6" msgLevel="fatalerror">
+            <CalcId>101031</CalcId>
+            <Msg>A Hivatkozott beküldési azonosító kitöltésre került, de a Hiánypótlás vagy a Javítás rovat nem került jelölésre.    (Hibakód=&lt;M004&gt;)</Msg>
+        </Message>
+        <Message id="7" msgLevel="fatalerror">
+            <CalcId>101032</CalcId>
+            <Msg>A Hivatkozott ügyszám nem került kitöltésre, de a Hiánypótlás vagy a Javítás rovat  jelölésre került.    (Hibakód=&lt;M005&gt;)</Msg>
+        </Message>
+        <Message id="8" msgLevel="fatalerror">
+            <CalcId>101033</CalcId>
+            <Msg>Az Időszak kezdő és záró dátumának  ugyanabba az évbe kell esnie!  (Hibakód=&lt;M032&gt;)</Msg>
+        </Message>
+        <Message id="9" msgLevel="fatalerror">
+            <CalcId>101034</CalcId>
+            <Msg>A Dátum mező kitöltése kötelező!  (Hibakód=&lt;M041&gt;)</Msg>
+        </Message>
+        <Message id="10" msgLevel="fatalerror">
+            <CalcId>101035</CalcId>
+            <Msg>A Dátum mező   kitöltése  teljes hosszon kötelező!  (Hibakód=&lt;M042&gt;)</Msg>
+        </Message>
+        <Message id="11" msgLevel="error">
+            <CalcId>101036</CalcId>
+            <Msg>[Nyomtatvány] C) lapon a vámtarifaszám és nyitó készlet adatokat mindenképp meg kell adni! (Hibakód=&lt;62/&gt;)</Msg>
+        </Message>
+        <Message id="12" msgLevel="error">
+            <CalcId>101037</CalcId>
+            <CalcId>101038</CalcId>
+            <CalcId>101039</CalcId>
+            <CalcId>101040</CalcId>
+            <CalcId>101041</CalcId>
+            <CalcId>101042</CalcId>
+            <CalcId>101043</CalcId>
+            <CalcId>101044</CalcId>
+            <CalcId>101045</CalcId>
+            <CalcId>101046</CalcId>
+            <CalcId>101047</CalcId>
+            <CalcId>101048</CalcId>
+            <CalcId>101049</CalcId>
+            <CalcId>101050</CalcId>
+            <Msg>[Nyomtatvány] Negatív mennyiség csak helyesbítés esetén adható meg! (Hibakód=&lt;63/&gt;)</Msg>
+        </Message>
+        <Message id="13" msgLevel="error">
+            <CalcId>101051</CalcId>
+            <Msg>[Nyomtatvány] Hiánypótlás vagy Javítás esetén meg kell adnia a "Hivatkozott beküldési azonosítót"! (Hibakód=&lt;56/&gt;)</Msg>
+        </Message>
+        <Message id="14" msgLevel="error">
+            <CalcId>101052</CalcId>
+            <Msg>[Nyomtatvány] "Hivatkozott beküldési azonosító" kitöltése esetén jelölni kell a Hiánypótlást vagy Javítást! (Hibakód=&lt;98/&gt;)</Msg>
+        </Message>
+        <Message id="15" msgLevel="error">
+            <CalcId>101053</CalcId>
+            <Msg>[Nyomtatvány] B) rovatban az időszak intervalluma hibás! (Hibakód=&lt;59/&gt;)</Msg>
+        </Message>
+        <Message id="16" msgLevel="error">
+            <CalcId>101054</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
+        </Message>
+        <Message id="17" msgLevel="error">
+            <CalcId>100</CalcId>
+            <Msg>kitöltött ( hibasvonalkod ) =&gt; jóbárkód ( hibasvonalkod ) (Hibakód=&lt;100/&gt;)</Msg>
+        </Message>
+        <Message id="18" msgLevel="fatalerror">
+            <CalcId>111</CalcId>
+            <Msg>A hivatkozott beküldési azonosító hibás  (Hibakód=&lt;M003&gt;)</Msg>
+        </Message>
+        <Message id="19" msgLevel="fatalerror">
+            <CalcId>101</CalcId>
+            <Msg>A  bejelentő neve mezőt kötelező kitölteni!  (Hibakód=&lt;M008&gt;)</Msg>
+        </Message>
+        <Message id="20" msgLevel="fatalerror">
+            <CalcId>51</CalcId>
+            <Msg>Az adószám CDV hibás!  (Hibakód=&lt;M001&gt;)</Msg>
+        </Message>
+        <Message id="21" msgLevel="fatalerror">
+            <CalcId>99</CalcId>
+            <Msg>Az adószám nem került teljes hosszban kitöltésre!  (Hibakód=&lt;M002&gt;)</Msg>
+        </Message>
+        <Message id="22" msgLevel="fatalerror">
+            <CalcId>50</CalcId>
+            <Msg>A Telephely engedélyszám nem került teljes hosszban kitöltésre!  (Hibakód=&lt;M007&gt;)</Msg>
+        </Message>
+        <Message id="23" msgLevel="fatalerror">
+            <CalcId>132</CalcId>
+            <Msg>A Telephely engedélyszám hibás!  (Hibakód=&lt;M006&gt;)</Msg>
+        </Message>
+        <Message id="24" msgLevel="fatalerror">
+            <CalcId>52</CalcId>
+            <Msg>Az rányítószám mező minden karakterét kötelező kitölteni!  (Hibakód=&lt;M010&gt;)</Msg>
+        </Message>
+        <Message id="25" msgLevel="fatalerror">
+            <CalcId>102</CalcId>
+            <Msg>Az Irányítószám mezőt kötelező kitölteni!   (Hibakód=&lt;M009&gt;)</Msg>
+        </Message>
+        <Message id="26" msgLevel="fatalerror">
+            <CalcId>103</CalcId>
+            <Msg>A város/község mezőt kötelező kitölteni!   (Hibakód=&lt;M011&gt;)</Msg>
+        </Message>
+        <Message id="27" msgLevel="fatalerror">
+            <CalcId>104</CalcId>
+            <Msg>A Közterület neve mezőt kötelező kitölteni!  (Hibakód=&lt;M012&gt;)</Msg>
+        </Message>
+        <Message id="28" msgLevel="fatalerror">
+            <CalcId>105</CalcId>
+            <Msg>A Házszám mezőt kötelező kitölteni!   (Hibakód=&lt;M013&gt;)</Msg>
+        </Message>
+        <Message id="29" msgLevel="fatalerror">
+            <CalcId>48</CalcId>
+            <Msg>Az Időszak kezdeteként  a tárgyhónap  első napát kell megjelölni.  (Hibakód=&lt;M030&gt;)</Msg>
+        </Message>
+        <Message id="30" msgLevel="error">
+            <CalcId>47</CalcId>
+            <Msg>Hibás Dátum! (Hibakód=&lt;47/&gt;)</Msg>
+        </Message>
+        <Message id="31" msgLevel="fatalerror">
+            <CalcId>133</CalcId>
+            <Msg>Az Időszak végeként  a tárgyhónap  utolsó napát kell megjelölni.  (Hibakód=&lt;M031&gt;)</Msg>
+        </Message>
+        <Message id="32" msgLevel="error">
+            <CalcId>49</CalcId>
+            <Msg>Hibás dátum! (Hibakód=&lt;49/&gt;)</Msg>
+        </Message>
+        <Message id="33" msgLevel="fatalerror">
+            <CalcId>106</CalcId>
+            <Msg>A  Helység mezőt kötelező kitölteni!   (Hibakód=&lt;M040&gt;)</Msg>
+        </Message>
+        <Message id="34" msgLevel="fatalerror">
+            <CalcId>54</CalcId>
+            <Msg>A Bejelentő azonosító mezőben feltüntettt azonosító hibás!   (Hibakód=&lt;M046&gt;)</Msg>
+        </Message>
+        <Message id="35" msgLevel="fatalerror">
+            <CalcId>109</CalcId>
+            <Msg>A bejelentő azonosítót kötelező kitölteni!  (Hibakód=&lt;M045&gt;)</Msg>
+        </Message>
+        <Message id="36" msgLevel="fatalerror">
+            <CalcId>110</CalcId>
+            <Msg>A Nyitókészlet mennyiségét ki kell tölteni.  (Hibakód=&lt;M057&gt;)</Msg>
+        </Message>
+        <Message id="37" msgLevel="fatalerror">
+            <CalcId>131</CalcId>
+            <Msg>A vámtarifaszámot ki kell választani az  értéklistából.  (Hibakód=&lt;M050&gt;)</Msg>
+        </Message>
+        <Message id="38" msgLevel="fatalerror">
+            <CalcId>128</CalcId>
+            <Msg>A  Dátum mezőben megadott dátum nem lehet korábbi, mint a kitöltés aktuális dátuma! (Hibakód=&lt;M043&gt;)</Msg>
+        </Message>
+        <Message id="39" msgLevel="error">
+            <CalcId>100007</CalcId>
+            <CalcId>100008</CalcId>
+            <CalcId>100005</CalcId>
+            <CalcId>100016</CalcId>
+            <CalcId>100017</CalcId>
+            <CalcId>100018</CalcId>
+            <CalcId>100006</CalcId>
+            <CalcId>100009</CalcId>
+            <CalcId>100010</CalcId>
+            <CalcId>100004</CalcId>
+            <CalcId>100015</CalcId>
+            <Msg>A mező kötelezően kitöltendő! (Hibakód=&lt;m001&gt;)</Msg>
+        </Message>
+        <SearchFieldGroupId>120004</SearchFieldGroupId>
+        <SearchFieldGroupId>120002</SearchFieldGroupId>
+        <SearchFieldGroupId>120006</SearchFieldGroupId>
+        <SearchFieldGroupId>120009</SearchFieldGroupId>
+        <SearchFieldGroupId>120019</SearchFieldGroupId>
+        <ValuesList id="1093492030" index="1">
+            <List>0000=Vegyes fém</List>
+            <List>7204=Vas</List>
+            <List>7404=Réz</List>
+            <List>7503=Nikkel</List>
+            <List>7602=Alumínium</List>
+            <List>7802=Ólom</List>
+            <List>7902=Cink</List>
+            <List>8002=Ón</List>
+            <List>8101=Wolfram</List>
+            <List>8102=Molibdén</List>
+            <List>8103=Tantál</List>
+            <List>8104=Magnézium</List>
+            <List>8105=Kobalt</List>
+            <List>8106=Bizmut</List>
+            <List>8107=Kadmium</List>
+            <List>8108=Titán</List>
+            <List>8109=Cirkónium</List>
+            <List>8110=Antimon</List>
+            <List>8111=Mangán</List>
+            <List>8112=Króm és Vanádium</List>
+            <Value>0000</Value>
+            <Value>7204</Value>
+            <Value>7404</Value>
+            <Value>7503</Value>
+            <Value>7602</Value>
+            <Value>7802</Value>
+            <Value>7902</Value>
+            <Value>8002</Value>
+            <Value>8101</Value>
+            <Value>8102</Value>
+            <Value>8103</Value>
+            <Value>8104</Value>
+            <Value>8105</Value>
+            <Value>8106</Value>
+            <Value>8107</Value>
+            <Value>8108</Value>
+            <Value>8109</Value>
+            <Value>8110</Value>
+            <Value>8111</Value>
+            <Value>8112</Value>
+        </ValuesList>
+        <ValuesList id="980748423" index="2">
+            <List>201=Összes bevételezés eladóktól/átadóktól</List>
+            <List>202=Saját keletkezésű növekedés</List>
+            <List>203=Átosztályozás miatti növekedés (vámtarifaszám változással járó)</List>
+            <List>204=Feldolgozás miatti növekedés</List>
+            <List>205=Bevételezés bontásból</List>
+            <List>206=Bevételezés bérmunkából</List>
+            <List>207=Szállítási többlet</List>
+            <List>208=Áttárolás másik telephelyről</List>
+            <List>209=Összes bevételezés eladóktól/átadóktól telephely nélkül végzett tevékenység esetén</List>
+            <List>210=Korrekciós növekedés</List>
+            <List>211=Bevételezés átmeneti időszakból</List>
+            <Value>201</Value>
+            <Value>202</Value>
+            <Value>203</Value>
+            <Value>204</Value>
+            <Value>205</Value>
+            <Value>206</Value>
+            <Value>207</Value>
+            <Value>208</Value>
+            <Value>209</Value>
+            <Value>210</Value>
+            <Value>211</Value>
+        </ValuesList>
+        <ValuesList id="-1355072069" index="3">
+            <List>301=Összes kiadás vevőknek/átvevőknek</List>
+            <List>302=Saját keletkezésű csökkenés</List>
+            <List>303=Átosztályozás miatti csökkenés (vámtarifaszám változással járó)</List>
+            <List>304=Feldolgozás miatti csökkenés</List>
+            <List>306=Kiadás bérmunkára</List>
+            <List>307=Szállítási hiány</List>
+            <List>308=Áttárolás másik telephelyre</List>
+            <List>309=Összes kiadás vevőknek/átvevőknek telephely fenntartása nélkül végzett tevékenység esetén</List>
+            <List>310=Korrekciós csökkenés</List>
+            <List>311=Kiadás átmeneti időszakból</List>
+            <Value>301</Value>
+            <Value>302</Value>
+            <Value>303</Value>
+            <Value>304</Value>
+            <Value>306</Value>
+            <Value>307</Value>
+            <Value>308</Value>
+            <Value>309</Value>
+            <Value>310</Value>
+            <Value>311</Value>
+        </ValuesList>
+    </Form>
+</WebUIModel>
